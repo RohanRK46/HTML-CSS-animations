@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+}
+
+.container{
+    position: absolute; 
+    height: 300px;
+    width: 1000px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+h1{
+    position: relative;
+    top: 110px;
+    left: 45px;
+    font-size: 4em;
+}
+
+h1{
+    animation: animate 10s ease infinite;
+    background-image: url(./);
+    background-clip: text;
+    background-size: 300%;
+    color: transparent;
+}
+
+@keyframes animate {
+    0%{
+        background-position: 0%;
+    }
+    30%{
+        background-position: 30%;
+    }
+    50%{
+        background-position: 50%;
+    }
+    70%{
+        background-position: 70%;
+    }
+    100%{
+        background-position: 100%;
+    }
+}
+
